@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ipynb_checkpoints/
+
+# 環境
+.env
+.venv/
+venv/
+
+# OS・エディタ
+.DS_Store
+.idea/
+.vscode/
+
+# データセットと、それを元に作ったもの（作り方は DATA.md）
+dataset/**
+!dataset/*/
+!dataset/*/data_select.py
+
+# 自分で回した探索の結果、結果ファイルから取り出したコード、図の確認用の SVG
+outputs/
+/RQ*.svg
+_adhitlas/results/**/*.py

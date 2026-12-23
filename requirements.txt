@@ -1,0 +1,13 @@
+# 型チェック
+mypy
+pandas-stubs
+types-tqdm
+
+# 実行
+backoff
+numpy
+openai
+pandas
+python-dotenv
+scipy
+tqdm
